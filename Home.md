@@ -1,6 +1,4 @@
-# [![logo](http://jaystack.com/wp-content/uploads/2017/08/repatch-logo.png)](https://www.npmjs.com/package/repatch)
-
-# API Reference
+# <a href="https://www.npmjs.com/package/repatch"><img alt="Repatch" src="http://jaystack.com/wp-content/uploads/2017/08/repatch-logo.png" height="50px"></a> API Reference
 
 ## Top-Level Exports
 

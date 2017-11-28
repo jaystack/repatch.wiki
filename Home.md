@@ -2,8 +2,8 @@
 
 ## Top-Level Exports
 
-#### [Store](store) (Default export)
-#### [thunk](thunk)
+#### [Store](store.md) (Default export)
+#### [thunk](thunk.md)
 
 ## Importing
 
